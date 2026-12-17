@@ -22,7 +22,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\Takuhako-OSS-Sources-1.5.0.zip
 
 v1.5.0 の ZIP の SHA-256 は `f960b3bae58f08c514f4383850a6445846cf346fd434cb1283d901fd3ee16048`（57,326,343 bytes）です。
 
-> **注意:** GitHub が自動で付ける「Source code (zip)」「Source code (tar.gz)」や「Code → Download ZIP」は、このリポジトリの案内文書だけのスナップショットです。ライブラリのソース一式は入っていません。ライブラリのソースは、上記の `Takuhako-OSS-Sources-1.5.0.zip` に収録しています。別の版や最新タグで代用しないでください。
+> **注意:** GitHub が自動で付ける「Source code (zip)」「Source code (tar.gz)」や「Code → Download ZIP」は、このリポジトリの案内文書とライセンス本文だけのスナップショットです。ライブラリのソース一式は入っていません。ライブラリのソースは、上記の `Takuhako-OSS-Sources-1.5.0.zip` に収録しています。別の版や最新タグで代用しないでください。
 
 ## このリポジトリの内容
 
